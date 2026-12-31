@@ -1,13 +1,25 @@
 ﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IIT Admission QA Report</title><style>
-body{margin:0;background:#f5f7fb;color:#101a33;font:16px/1.6 Segoe UI,sans-serif}
-header{background:#14245c;color:#fff;padding:48px 20px;text-align:center}
-main{max-width:860px;margin:auto;padding:20px}
-.c{background:#fff;border:1px solid #dbe1ee;border-left:6px solid #c0243f;border-radius:10px;padding:16px;margin-bottom:12px}
-a{display:inline-block;background:#2447d8;color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none}
+<title>QA Test Report | IIT Admission Page</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f9;color:#17213a;font:15px/1.6 Segoe UI,sans-serif}
+header{background:#132552;color:#fff;padding:40px 20px;border-bottom:5px solid #d5a63a}
+.w{max-width:940px;margin:auto}main{padding:24px 20px}h1{margin:0;font-size:30px}
+h2{font-size:19px;border-bottom:2px solid #132552;padding-bottom:6px;margin-top:32px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.c{background:#fff;border:1px solid #dde2ee;border-radius:8px;padding:16px}.c b{display:block;font-size:30px}
+.s{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid #dde2ee;padding:10px;text-align:left;vertical-align:top}th{background:#e8ecf6}
+.r{color:#b8203a;font-weight:700}.btn{display:inline-block;margin-top:24px;background:#132552;color:#fff;padding:10px 22px;border-radius:6px;text-decoration:none}
+footer{text-align:center;color:#66708a;padding:24px}
 </style></head><body>
-<header><h1>IIT Admission Page Test Report</h1><p>Playwright automation by Safdar Hussain | 31 December 2026</p></header>
-<main><h2>Result: page check failed in Chromium, Firefox and WebKit</h2>
-<div class="c"><b>Mobile layout</b><br>The admission page scrolls sideways at 375 px width (213 px extra in WebKit).</div>
-<div class="c"><b>Page title</b><br>The site's HTML title is "frontend" instead of the institute name.</div>
-<p><a href="report/index.html">View full Playwright report</a></p></main></body></html>
+<header><div class="w"><h1>Quality Assurance Test Report</h1><div>Institute of Information Technology: Admission Page</div></div></header>
+<main class="w">
+<h2>Test information</h2>
+<div class="s"><table><tr><th>URL</th><td>https://iit.org.pk/admission</td></tr><tr><th>Tester</th><td>Safdar Hussain</td></tr><tr><th>Date</th><td>31 December 2026</td></tr><tr><th>Tool</th><td>Playwright</td></tr><tr><th>Browsers</th><td>Chromium, Firefox, WebKit</td></tr></table></div>
+<h2>Summary</h2>
+<div class="g"><div class="c"><b>3</b>Browser runs</div><div class="c"><b>0</b>Passed</div><div class="c"><b class="r">3</b>Failed</div><div class="c"><b>2</b>Issues reported</div></div>
+<h2>Issues found</h2>
+<div class="s"><table><tr><th>ID</th><th>Issue</th><th>Severity</th><th>Recommendation</th></tr>
+<tr><td>BUG01</td><td>Page scrolls sideways at 375 px mobile width (213 px extra in WebKit)</td><td class="r">Medium</td><td>Make wide elements responsive</td></tr>
+<tr><td>BUG02</td><td>HTML page title is "frontend"</td><td>Low</td><td>Set a meaningful title with the institute name</td></tr></table></div>
+<h2>Not yet tested</h2><p>Admission form validation, content accuracy and full manual testing.</p>
+<a class="btn" href="report/index.html">View full Playwright report</a>
+</main><footer>Prepared by Safdar Hussain</footer></body></html>
